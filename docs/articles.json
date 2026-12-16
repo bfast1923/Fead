@@ -1,15 +1,795 @@
 {
-  "generated_at": "2026-12-16T05:30:07.395103+00:00",
-  "count": 100,
+  "generated_at": "2026-12-16T20:42:28.353350+00:00",
+  "count": 106,
   "articles": [
     {
-      "id": "ebfee5e362f4",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "id": "c69a3dbfa740",
+      "title": "Minnesota Takes on the Federal Government",
+      "link": "https://www.theatlantic.com/ideas/2026/12/minnesota-alex-pretti-prosecution/689798/?utm_source=feed",
+      "summary": "The state is trying to seek justice for Alex Pretti\u2019s death\u2014and the Trump administration can\u2019t possibly be happy about it.",
+      "source": "The Atlantic",
+      "topic": "Culture",
+      "published": "2026-12-16T20:30:25+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "3743f355c678",
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "summary": "Whether you\u2019re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when yo",
+      "source": "The Verge",
+      "topic": "Technology",
+      "published": "2026-12-16T20:30:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "db2658559943",
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple\u2019s stores",
+      "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works,",
+      "source": "The Verge",
+      "topic": "Technology",
+      "published": "2026-12-16T20:21:56+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "1b6cd94ff30d",
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "source": "BBC Business",
+      "topic": "Business",
+      "published": "2026-12-16T20:13:46+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "5955826445c2",
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+      "source": "CNBC Business",
+      "topic": "Business",
+      "published": "2026-12-16T20:13:36+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "5341db90a6b1",
+      "title": "Alexa is coming to the Amazon Photos app",
+      "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find",
+      "source": "The Verge",
+      "topic": "Technology",
+      "published": "2026-12-16T20:06:29+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "6b4afff01dc6",
+      "title": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehler-Danlos",
+      "link": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
+      "summary": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehler-Danlos syndrome.",
+      "source": "STAT News",
+      "topic": "Health",
+      "published": "2026-12-16T20:00:54+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "97685013c54c",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+      "source": "Ars Technica",
+      "topic": "Technology",
+      "published": "2026-12-16T19:46:55+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "12d99dd3e462",
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's r",
+      "source": "The Verge",
+      "topic": "Technology",
+      "published": "2026-12-16T19:45:40+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "570e49bd132b",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
       "source": "BBC World",
       "topic": "World",
-      "published": "2026-12-16T04:49:00+00:00",
+      "published": "2026-12-16T19:26:16+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "85d62c0eb5e4",
+      "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN position in the Golan Heights.",
+      "source": "BBC World",
+      "topic": "World",
+      "published": "2026-12-16T19:24:43+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "6e061796a538",
+      "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+      "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
+      "summary": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
+      "source": "CNBC Business",
+      "topic": "Business",
+      "published": "2026-12-16T19:02:28+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "c82fc84b114e",
+      "title": "The theory that Neanderthals were cannibals may be all wrong",
+      "link": "https://www.scientificamerican.com/article/the-theory-that-neanderthals-were-cannibals-may-be-all-wrong/",
+      "summary": "Cut marks on Neanderthal bones differ from those made on the bones of reindeer butchered by these ancient hominins",
+      "source": "Scientific American",
+      "topic": "Science",
+      "published": "2026-12-16T19:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "29f276b729dc",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "source": "Ars Technica",
+      "topic": "Technology",
+      "published": "2026-12-16T18:47:34+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "7dd3f6f3dc54",
+      "title": "The Better-Late-Than-Never China Hawk",
+      "link": "https://www.theatlantic.com/national-security/2026/12/howard-lutnick-china-nvidia-commerce/689795/?utm_source=feed",
+      "summary": "The commerce secretary faces a Senate grilling tomorrow over illegal chip exports to China.",
+      "source": "The Atlantic",
+      "topic": "Culture",
+      "published": "2026-12-16T18:42:01+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "d5c730bd5863",
+      "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
+      "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one \u2014 and now, social media can't get enough.",
+      "source": "NPR Business",
+      "topic": "Business",
+      "published": "2026-12-16T18:37:36+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "cb86db1b37f8",
+      "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+      "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
+      "source": "CNBC Business",
+      "topic": "Business",
+      "published": "2026-12-16T18:35:10+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "8eeb45506d46",
+      "title": "I tested several cases for the Switch 2 and these are the best",
+      "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+      "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it\u2019s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches \u2014 or worse. I\u2019ve tested sev",
+      "source": "The Verge",
+      "topic": "Technology",
+      "published": "2026-12-16T18:31:40+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "ea7daf6e72e1",
+      "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, ",
+      "source": "The Verge",
+      "topic": "Technology",
+      "published": "2026-12-16T18:30:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "ddc2d6a3d1c0",
+      "title": "STAT+: Were your 2026 health AI predictions right?",
+      "link": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
+      "summary": "In this edition of AI Prognosis, Brittany Trang looks back at readers' 2026 health AI predictions to see what they got right, and where they missed.",
+      "source": "STAT News",
+      "topic": "Health",
+      "published": "2026-12-16T18:26:10+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "17507e3cb406",
+      "title": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
+      "link": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
+      "summary": "The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak.",
+      "source": "STAT News",
+      "topic": "Health",
+      "published": "2026-12-16T18:20:49+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "e3db277a5fc3",
+      "title": "How Trump Could Stop Congress From Investigating",
+      "link": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-jonathan-shaub-trump-stop-congress-investigating/689796/?utm_source=feed",
+      "summary": "Jonathan Shaub on how Trump could block congressional investigations and whether impeachment is inevitable.",
+      "source": "The Atlantic",
+      "topic": "Culture",
+      "published": "2026-12-16T18:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "801df1e09ccd",
+      "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+      "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
+      "summary": "United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.",
+      "source": "CNBC Business",
+      "topic": "Business",
+      "published": "2026-12-16T17:57:28+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "94c7b8b285cd",
+      "title": "Ex-MP guilty of sexually assaulting woman",
+      "link": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss",
+      "summary": "Conor McGinn, 42, kissed and groped the woman at the Arts Theatre Club in Soho, London in 2022.",
+      "source": "BBC Politics",
+      "topic": "Politics",
+      "published": "2026-12-16T17:53:35+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "0b0d32334bf4",
+      "title": "Google\u2019s hard stance on AI search in schools just cost it $1 billion",
+      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "summary": "FTC gets Google to cave to parents\u2019 demands on AI search in schools.",
+      "source": "Ars Technica",
+      "topic": "Technology",
+      "published": "2026-12-16T17:49:10+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "2d578212f7cb",
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+      "source": "BBC World",
+      "topic": "World",
+      "published": "2026-12-16T17:45:34+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "de4006ba4b3d",
+      "title": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
+      "link": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss",
+      "summary": "Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from allowing bets on clinical trials and regulatory approvals.",
+      "source": "STAT News",
+      "topic": "Health",
+      "published": "2026-12-16T17:07:32+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "1636c7955feb",
+      "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+      "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+      "summary": "Cox Automotive forecasts 16.2 million U.S. new vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
+      "source": "CNBC Business",
+      "topic": "Business",
+      "published": "2026-12-16T16:59:29+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "f1f82a8a2f79",
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president was ordered in 2024 to pay $83m (\u00a366m) to writer E Jean Carroll for defaming her.",
+      "source": "BBC World",
+      "topic": "World",
+      "published": "2026-12-16T16:54:50+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "e5cac5e8b018",
+      "title": "Two arrested in fraud investigation at Evri",
+      "link": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+      "summary": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
+      "source": "BBC Business",
+      "topic": "Business",
+      "published": "2026-12-16T16:53:13+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "5cc869ec8c79",
+      "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
+      "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
+      "source": "NPR Politics",
+      "topic": "Politics",
+      "published": "2026-12-16T16:45:02+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "97d252d39dcd",
+      "title": "Trump Is Just Reading Putin\u2019s Lines",
+      "link": "https://www.theatlantic.com/ideas/2026/12/trump-putin-russia-ukraine/689794/?utm_source=feed",
+      "summary": "The president\u2019s \u201cgut\u201d enables Russia\u2019s continuing aggression.",
+      "source": "The Atlantic",
+      "topic": "Culture",
+      "published": "2026-12-16T16:41:48+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "e2d4dbd682e9",
+      "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
+      "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to \u00e0 la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
+      "source": "NPR Health",
+      "topic": "Health",
+      "published": "2026-12-16T16:32:04+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "a4d80c28a45d",
+      "title": "Scientists just set a new superconductivity record",
+      "link": "https://www.scientificamerican.com/article/scientists-just-set-a-new-superconductivity-record/",
+      "summary": "Three labs saw superconductivity at a temperature just below freezing",
+      "source": "Scientific American",
+      "topic": "Science",
+      "published": "2026-12-16T16:30:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "5ab3188133b2",
+      "title": "A Galactic Interior",
+      "link": "https://www.theatlantic.com/photography/2026/12/day-16-2026-space-telescope-advent-calendar-galactic-interior/689739/?utm_source=feed",
+      "summary": "Day 16 of the 2026 Space Telescope Advent Calendar",
+      "source": "The Atlantic",
+      "topic": "Culture",
+      "published": "2026-12-16T16:10:34+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "97d512147d77",
+      "title": "Henry Zeffman: Some clarity over licence fee but questions remain for BBC and Burnham",
+      "link": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister announced a new \u00a3150 funding plan for the BBC that is \u00a330 less than the current licence fee.",
+      "source": "BBC Politics",
+      "topic": "Politics",
+      "published": "2026-12-16T16:01:41+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "4ea8b4f78c48",
+      "title": "Astronomers find a ghostly galaxy filled with giant stars",
+      "link": "https://www.scientificamerican.com/article/astronomers-find-a-ghostly-galaxy-filled-with-giant-stars/",
+      "summary": "Born in the first billion years after the big bang, this weird galaxy has the most pristine population of early stars that anyone has ever seen",
+      "source": "Scientific American",
+      "topic": "Science",
+      "published": "2026-12-16T16:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "ad3c8798d9aa",
+      "title": "Daily Cartoon: Wednesday, December 16th",
+      "link": "https://www.newyorker.com/cartoons/daily-cartoon/wednesday-december-16th-holiday-sidewalks",
+      "summary": "A drawing that riffs on the latest news and happenings.",
+      "source": "The New Yorker",
+      "topic": "Culture",
+      "published": "2026-12-16T16:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "b59826fd75f3",
+      "title": "The Best Books of 2026",
+      "link": "https://www.newyorker.com/best-books-2026",
+      "summary": "The New Yorker\u2019s editors and critics choose the essential reads in fiction, poetry, and nonfiction of 2026.",
+      "source": "The New Yorker",
+      "topic": "Culture",
+      "published": "2026-12-16T16:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "04eaf1bdfd0b",
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "source": "Ars Technica",
+      "topic": "Technology",
+      "published": "2026-12-16T15:14:56+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "7e8e8a8a7d2c",
+      "title": "Don\u2019t Eliminate the Filibuster\u2014Fix It",
+      "link": "https://www.theatlantic.com/ideas/2026/12/us-senate-filibuster-legislation/689792/?utm_source=feed",
+      "summary": "A filibuster is a valuable tool for extreme cases. But the current rule gives far too much power to the party in the minority.",
+      "source": "The Atlantic",
+      "topic": "Culture",
+      "published": "2026-12-16T15:05:39+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "af7e9de724f6",
+      "title": "Everyone's pivoting to military space\u2014except this deep space startup",
+      "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+      "source": "Ars Technica",
+      "topic": "Technology",
+      "published": "2026-12-16T14:43:16+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "a293b3464352",
+      "title": "STAT+: Medicare\u2019s obesity drug pilot is taking off, but unequally",
+      "link": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
+      "summary": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data.",
+      "source": "STAT News",
+      "topic": "Health",
+      "published": "2026-12-16T14:40:48+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "1efedb522837",
+      "title": "STAT+: Pharmalittle: We\u2019re reading about a GSK data licensing deal, the FDA user fee system, and more",
+      "link": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss",
+      "summary": "Incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee system that helps fund the FDA",
+      "source": "STAT News",
+      "topic": "Health",
+      "published": "2026-12-16T14:35:56+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "6da0061ad6a4",
+      "title": "Landlords who fail to fix properties face fast-track seizure",
+      "link": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday.",
+      "source": "BBC Politics",
+      "topic": "Politics",
+      "published": "2026-12-16T14:34:08+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "09926e652ab2",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "source": "BBC World",
+      "topic": "World",
+      "published": "2026-12-16T14:22:58+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "f0d3dfd1e73a",
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "source": "BBC World",
+      "topic": "World",
+      "published": "2026-12-16T14:21:56+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "89cbf796ca0e",
+      "title": "Travelodge criticised for ending bookings for rough sleepers",
+      "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+      "source": "BBC Business",
+      "topic": "Business",
+      "published": "2026-12-16T14:12:01+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "a37920c92225",
+      "title": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
+      "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels a",
+      "source": "MIT Technology Review",
+      "topic": "Technology",
+      "published": "2026-12-16T14:10:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "1589f7fe2934",
+      "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
+      "link": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
+      "summary": "American Airlines customers will have to spend more to earn some frequent flyer status levels in the upcoming earning year.",
+      "source": "CNBC Business",
+      "topic": "Business",
+      "published": "2026-12-16T14:00:01+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "c2431685fe9b",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Clo",
+      "source": "MIT Technology Review",
+      "topic": "Technology",
+      "published": "2026-12-16T14:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "69735264d4f4",
+      "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+      "summary": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
+      "source": "NPR World",
+      "topic": "World",
+      "published": "2026-12-16T13:58:16+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "e598f759739e",
+      "title": "Scientists discover first new U.S. land mammal in eight decades",
+      "link": "https://www.scientificamerican.com/article/scientists-discover-first-new-u-s-land-mammal-in-eight-decades/",
+      "summary": "The Miip\u0289v\u0289chi shrew, previously unknown to biology, has been hiding out in the mountains of Colorado",
+      "source": "Scientific American",
+      "topic": "Science",
+      "published": "2026-12-16T13:39:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "e5d3209b7348",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical sys",
+      "source": "MIT Technology Review",
+      "topic": "Technology",
+      "published": "2026-12-16T13:30:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "466db88afb32",
+      "title": "Making data security an advantage in the AI era",
+      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental c",
+      "source": "MIT Technology Review",
+      "topic": "Technology",
+      "published": "2026-12-16T13:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "57d18171b8d5",
+      "title": "2026 gave us the greatest map of our galaxy ever. Here\u2019s how to read it",
+      "link": "https://www.scientificamerican.com/article/heres-how-to-read-the-greatest-map-of-our-galaxy-ever-made/",
+      "summary": "How do scientists pull discoveries from 400 terabytes of data on billions of stars? This graphics-led walkthrough helps explain",
+      "source": "Scientific American",
+      "topic": "Science",
+      "published": "2026-12-16T13:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "416c45f61a52",
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+      "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and ",
+      "source": "ScienceDaily",
+      "topic": "Science",
+      "published": "2026-12-16T12:38:32+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "40bdd26225dc",
+      "title": "What is happening to UK prices?",
+      "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+      "source": "BBC Business",
+      "topic": "Business",
+      "published": "2026-12-16T12:28:25+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "3a4d88ca5c6b",
+      "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+      "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+      "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+      "source": "NPR Politics",
+      "topic": "Politics",
+      "published": "2026-12-16T12:21:39+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "cae0bbd1e356",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "source": "Ars Technica",
+      "topic": "Technology",
+      "published": "2026-12-16T12:15:53+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "72add55ef993",
+      "title": "What Hollywood Should Adapt Next",
+      "link": "https://www.newyorker.com/books/what-were-reading/what-hollywood-should-adapt-next",
+      "summary": "Our film critic on four especially cinematic books.",
+      "source": "The New Yorker",
+      "topic": "Culture",
+      "published": "2026-12-16T12:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "eafd6274c553",
+      "title": "Henry VIII\u2019s trusted enforcer may have secretly saved a book he was meant to destroy",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+      "summary": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII\u2019s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandest",
+      "source": "ScienceDaily",
+      "topic": "Science",
+      "published": "2026-12-16T11:41:05+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "f5cba41f8a96",
+      "title": "California\u2019s ocean is turning tropical amid a devastating heat wave",
+      "link": "https://www.scientificamerican.com/article/californias-ocean-is-turning-tropical-amid-a-devastating-heat-wave/",
+      "summary": "The massive spike in water temperatures is already warping local ecosystems and could get worse",
+      "source": "Scientific American",
+      "topic": "Science",
+      "published": "2026-12-16T11:30:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "f9180e87fb83",
+      "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss",
+      "summary": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.",
+      "source": "BBC Politics",
+      "topic": "Politics",
+      "published": "2026-12-16T11:21:38+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "36d2709e2a1b",
+      "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+      "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
+      "source": "NPR Business",
+      "topic": "Business",
+      "published": "2026-12-16T11:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "30cab311a185",
+      "title": "The Messy Politics of Liang Jiecai\u2019s Killing",
+      "link": "https://www.newyorker.com/news/the-lede/the-messy-politics-of-liang-jiecais-killing",
+      "summary": "Among Asian Americans, the deadly beating of a Chinese immigrant by Black kids has provoked reactions that are as varied as the community itself.",
+      "source": "The New Yorker",
+      "topic": "Culture",
+      "published": "2026-12-16T11:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "be73cad242a2",
+      "title": "Marina Abramovi\u0107\u2019s Balkan Extravaganza",
+      "link": "https://www.newyorker.com/magazine/2026/12/28/balkan-erotic-epic-marina-abramovic-dance-review",
+      "summary": "Now eighty years old, the high priestess of performance art brings a wild and strange dreamscape of memory and nationhood to the Park Avenue Armory.",
+      "source": "The New Yorker",
+      "topic": "Culture",
+      "published": "2026-12-16T11:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "edfbd1a31017",
+      "title": "Donald Trump\u2019s Lame-Duck World Order at the G-20 Summit",
+      "link": "https://www.newyorker.com/news/global-notes/donald-trumps-lame-duck-world-order-at-the-g-20-summit",
+      "summary": "On display in Florida was the self-congratulatory preening of Trump\u2019s Presidency, coupled with the cynicism of an Administration notorious for its self-dealing.",
+      "source": "The New Yorker",
+      "topic": "Culture",
+      "published": "2026-12-16T11:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "2b615a1e8ede",
+      "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+      "link": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
+      "source": "BBC Politics",
+      "topic": "Politics",
+      "published": "2026-12-16T10:58:13+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "3712edb8de16",
+      "title": "The secret to a longer life may involve less protein, not fewer calories",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+      "summary": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU\u2019s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food ",
+      "source": "ScienceDaily",
+      "topic": "Science",
+      "published": "2026-12-16T10:42:12+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "4551d393bcd2",
+      "title": "Degrading Farmland a \u2018Catalyst for Conflict,\u2019 U.N. Report Warns",
+      "link": "https://e360.yale.edu/digest/land-degradation-report-2026",
+      "summary": "A group of independent scientists is sounding an urgent alarm for the planet\u2019s agricultural lands, saying in a major new report that one-quarter of crop and pasturelands is now so degraded that those soil conditions imperil global food and political security. Read more on E360 \u2192",
+      "source": "Yale Environment 360",
+      "topic": "Climate",
+      "published": "2026-12-16T10:13:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "f539c31fd319",
+      "title": "Introducing AI @ Work",
+      "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "summary": "For more than 125 years, we\u2019ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and w",
+      "source": "MIT Technology Review",
+      "topic": "Technology",
+      "published": "2026-12-16T10:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "236c38de2bb0",
+      "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+      "summary": "With funding from Lutnick's Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top.",
+      "source": "NPR Politics",
+      "topic": "Politics",
+      "published": "2026-12-16T10:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "d0044e8d99c0",
+      "title": "Sen. Warren Revives $2 Trillion \u2018Buy Green\u2019 and \u2018Build Green\u2019 Proposals",
+      "link": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
+      "summary": "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal investment in clean energy. Sen. Elizabeth Warren (D-Mass.), who will hold the No. 3 spot in the Senate leadership when the 120th Co",
+      "source": "Inside Climate News",
+      "topic": "Climate",
+      "published": "2026-12-16T10:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "fff97962e1c7",
+      "title": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn\u2019t Know.",
+      "link": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/",
+      "summary": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read part one and part two of the series.&#160; Matt Scalici spent much of his teenage years wandering the hil",
+      "source": "Inside Climate News",
+      "topic": "Climate",
+      "published": "2026-12-16T09:55:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "e48645a7e1a4",
+      "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
+      "link": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/",
+      "summary": "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections. A world away from the large, rusted open-ocean fishing boats they were discussing, they were surrounded instead by calm, turquoise waters, palm tre",
+      "source": "Inside Climate News",
+      "topic": "Climate",
+      "published": "2026-12-16T09:50:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "cd62463176ce",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "source": "BBC Business",
+      "topic": "Business",
+      "published": "2026-12-16T09:11:30+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "6d0b6720692b",
+      "title": "Speaker Mike Johnson delivers farewell speech",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
+      "summary": "Mike Johnson delivered his final floor speech as speaker of the House, using the occasion to reflect on an extraordinary three years in which he held the role.",
+      "source": "NPR Politics",
+      "topic": "Politics",
+      "published": "2026-12-16T09:04:12+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "f5f827b7432d",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+      "source": "NPR World",
+      "topic": "World",
+      "published": "2026-12-16T06:48:18+00:00",
       "paywalled": false
     },
     {
@@ -23,16 +803,6 @@
       "paywalled": false
     },
     {
-      "id": "26aa662aa5af",
-      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-      "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Lemme, which was co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-      "source": "BBC Business",
-      "topic": "Business",
-      "published": "2026-12-16T03:00:46+00:00",
-      "paywalled": false
-    },
-    {
       "id": "87523e24da4f",
       "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
       "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
@@ -43,74 +813,64 @@
       "paywalled": false
     },
     {
-      "id": "18242001953d",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "source": "BBC World",
-      "topic": "World",
-      "published": "2026-12-16T01:44:27+00:00",
+      "id": "bd311e11d0dd",
+      "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of \u03b1-RuCl<sub>3</sub>",
+      "link": "https://www.nature.com/articles/s41586-026-11526-z",
+      "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11526-zAuthor Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of \u03b1-RuCl3",
+      "source": "Nature News",
+      "topic": "Science",
+      "published": "2026-12-16T00:00:00+00:00",
       "paywalled": false
     },
     {
-      "id": "ea8c565ef7db",
-      "title": "Sky blue is the future of LG\u2019s RGB LED TVs",
-      "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-      "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. P",
-      "source": "The Verge",
-      "topic": "Technology",
-      "published": "2026-12-16T01:00:00+00:00",
+      "id": "6ffc5d1a28bd",
+      "title": "Europe embarks on human spaceflight programme in \u2018historic\u2019 move",
+      "link": "https://www.nature.com/articles/d41586-026-04137-1",
+      "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04137-1Europe depends heavily on NASA to fly astronauts to space \u2014 now it has decided to end reliance on partners.",
+      "source": "Nature News",
+      "topic": "Science",
+      "published": "2026-12-16T00:00:00+00:00",
       "paywalled": false
     },
     {
-      "id": "bd28d21d3296",
-      "title": "Tesco plans grocery deliveries by drone",
-      "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-      "source": "BBC Business",
-      "topic": "Business",
-      "published": "2026-12-16T00:16:03+00:00",
+      "id": "386c183fcb09",
+      "title": "Tyres on the road going round and round darken distant ice and snow",
+      "link": "https://www.nature.com/articles/d41586-026-04076-x",
+      "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04076-xParticles created by tyre wear reduce ice reflectivity in the Alps, the Himalayas and beyond.",
+      "source": "Nature News",
+      "topic": "Science",
+      "published": "2026-12-16T00:00:00+00:00",
       "paywalled": false
     },
     {
-      "id": "33bebbd34f65",
-      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-      "source": "Ars Technica",
-      "topic": "Technology",
-      "published": "2026-12-15T23:33:33+00:00",
+      "id": "18c7109a7c8e",
+      "title": "How 3D printing could reduce humanity\u2019s \u2018material footprint\u2019",
+      "link": "https://www.nature.com/articles/d41586-026-03981-5",
+      "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03981-5Rapid growth in 3D-printed metal objects could make a dent in the massive quantities of waste metal that are produced worldwide.",
+      "source": "Nature News",
+      "topic": "Science",
+      "published": "2026-12-16T00:00:00+00:00",
       "paywalled": false
     },
     {
-      "id": "bd4216669ea5",
-      "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-      "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-      "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
-      "source": "CNBC Business",
-      "topic": "Business",
-      "published": "2026-12-15T23:16:17+00:00",
+      "id": "8f142e5087bd",
+      "title": "Why we need a science of selection",
+      "link": "https://www.nature.com/articles/d41586-026-04043-6",
+      "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04043-6In a world in which almost anything seems possible, people need to learn how to make the most effective choices.",
+      "source": "Nature News",
+      "topic": "Science",
+      "published": "2026-12-16T00:00:00+00:00",
       "paywalled": false
     },
     {
-      "id": "8944e09aa9b5",
-      "title": "Trump\u2019s Revenge on Minnesota",
-      "link": "https://www.theatlantic.com/newsletters/2026/12/minnesota-funding-cuts-trump/689791/?utm_source=feed",
-      "summary": "The president\u2019s latest attempt to strip federal assistance from a state that voted for Democrats may be his most egregious.",
-      "source": "The Atlantic",
-      "topic": "Culture",
-      "published": "2026-12-15T23:10:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "d05dd7dbc22b",
-      "title": "Well, It Could Be Worse",
-      "link": "https://www.theatlantic.com/culture/2026/12/avengers-doomsday-movie-review/689784/?utm_source=feed",
-      "summary": "Avengers: Doomsday is indefensible as cinema, but fun enough as story clean-up.",
-      "source": "The Atlantic",
-      "topic": "Culture",
-      "published": "2026-12-15T23:00:00+00:00",
-      "paywalled": true
+      "id": "228c6c9ff0d0",
+      "title": "Superconductivity around 0 \u00b0C observed in ultra-high-pressure experiments",
+      "link": "https://www.nature.com/articles/d41586-026-03861-y",
+      "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03861-yThree papers independently report a record high temperature for superconductivity in hydrogen-rich compounds under high-pressure conditions.",
+      "source": "Nature News",
+      "topic": "Science",
+      "published": "2026-12-16T00:00:00+00:00",
+      "paywalled": false
     },
     {
       "id": "2b4d2ee5e287",
@@ -120,116 +880,6 @@
       "source": "NPR Business",
       "topic": "Business",
       "published": "2026-12-15T22:37:17+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "8f04517f717e",
-      "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
-      "source": "BBC Politics",
-      "topic": "Politics",
-      "published": "2026-12-15T22:17:57+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "5a4da0704736",
-      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
-      "summary": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms.",
-      "source": "NPR Politics",
-      "topic": "Politics",
-      "published": "2026-12-15T22:06:56+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "940236a6ee9b",
-      "title": "Gemini\u2019s computer use is now free on Mac",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to ",
-      "source": "The Verge",
-      "topic": "Technology",
-      "published": "2026-12-15T21:45:14+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "b3385468a2e1",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "source": "BBC World",
-      "topic": "World",
-      "published": "2026-12-15T21:32:38+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "4c8e7aa07bec",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to ",
-      "source": "The Verge",
-      "topic": "Technology",
-      "published": "2026-12-15T21:09:49+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "554b81af1228",
-      "title": "Skylight\u2019s latest smart calendars have returned to their best price of the year",
-      "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
-      "summary": "Whether you&#8217;re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and",
-      "source": "The Verge",
-      "topic": "Technology",
-      "published": "2026-12-15T20:30:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "99eb4ed3e1e5",
-      "title": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
-      "link": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
-      "summary": "Highlights from the biggest hematology meeting of the year.",
-      "source": "STAT News",
-      "topic": "Health",
-      "published": "2026-12-15T20:29:15+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "cbe4493917b1",
-      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-      "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
-      "summary": "Cases of the parasitic flies have tripled since the start of November.",
-      "source": "Ars Technica",
-      "topic": "Technology",
-      "published": "2026-12-15T19:44:38+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "449c02b97dd5",
-      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-      "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
-      "summary": "Own a PlayStation 5 but somehow don\u2019t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram \u2014 small as it may be \u2014 is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version [&#8230",
-      "source": "The Verge",
-      "topic": "Technology",
-      "published": "2026-12-15T19:33:05+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "8f398f48518f",
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
-      "source": "BBC World",
-      "topic": "World",
-      "published": "2026-12-15T19:32:53+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "2dd5a532cfe0",
-      "title": "Bluesky gets an edit button",
-      "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-      "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings &#62; Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit im",
-      "source": "The Verge",
-      "topic": "Technology",
-      "published": "2026-12-15T19:15:36+00:00",
       "paywalled": false
     },
     {
@@ -243,264 +893,14 @@
       "paywalled": false
     },
     {
-      "id": "cd1509e3deff",
-      "title": "The correct way to add fractions incorrectly (according to math)",
-      "link": "https://www.scientificamerican.com/article/the-correct-way-to-add-fractions-incorrectly-according-to-math/",
-      "summary": "Sure, you could find a common denominator like you&rsquo;re supposed to, but adding straight across instead has some interesting mathematical applications",
-      "source": "Scientific American",
-      "topic": "Science",
-      "published": "2026-12-15T19:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "12fe37267c52",
-      "title": "STAT+: Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
-      "link": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss",
-      "summary": "Sanders plans to push for FDA reforms, and for lower drug prices.",
-      "source": "STAT News",
-      "topic": "Health",
-      "published": "2026-12-15T18:56:23+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "901a18ca3a60",
-      "title": "Wikipedia\u2019s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "source": "Ars Technica",
-      "topic": "Technology",
-      "published": "2026-12-15T18:49:20+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "2a26d0a549b7",
-      "title": "Scottish government opposes BBC licence fee council tax add-on",
-      "link": "https://www.bbc.co.uk/news/articles/c9e85l110dj1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Deputy First Minister Jenny Gilruth and Culture Secretary M\u00e0iri McAllan said the plans would \"cut across\" Scottish Parliament responsibilities.",
-      "source": "BBC Politics",
-      "topic": "Politics",
-      "published": "2026-12-15T18:48:41+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "5071823acf5e",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "source": "BBC World",
-      "topic": "World",
-      "published": "2026-12-15T18:02:43+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "0e2a498407a2",
-      "title": "An Execution That Haunted Artists and Writers for 150 Years",
-      "link": "https://www.theatlantic.com/culture/2026/12/manet-firing-squad/689719/?utm_source=feed",
-      "summary": "\u00c9douard Manet fixated on a macabre killing\u2014and made a frank, unblinking depiction of a death by firing squad.",
-      "source": "The Atlantic",
-      "topic": "Culture",
-      "published": "2026-12-15T18:02:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "a7813bcbc115",
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-      "source": "Ars Technica",
-      "topic": "Technology",
-      "published": "2026-12-15T18:00:31+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "4eafc3202637",
-      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-      "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
-      "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
-      "source": "Ars Technica",
-      "topic": "Technology",
-      "published": "2026-12-15T17:39:31+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "78ea7fe20efa",
-      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-      "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
-      "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
-      "source": "Ars Technica",
-      "topic": "Technology",
-      "published": "2026-12-15T17:03:32+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "e0e525b01b79",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-      "source": "BBC World",
-      "topic": "World",
-      "published": "2026-12-15T17:02:38+00:00",
-      "paywalled": false
-    },
-    {
       "id": "85e21b23d1fe",
       "title": "Takeaways from the Trump-hosted G20 summit",
       "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
       "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
-      "source": "NPR Politics",
-      "topic": "Politics",
+      "source": "NPR World",
+      "topic": "World",
       "published": "2026-12-15T17:01:00+00:00",
       "paywalled": false
-    },
-    {
-      "id": "811540bb32b2",
-      "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-      "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
-      "source": "BBC Politics",
-      "topic": "Politics",
-      "published": "2026-12-15T17:00:53+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "d0f7b08014a9",
-      "title": "The U.S. just approved Galleri, the first blood test of its kind to screen for multiple cancers",
-      "link": "https://www.scientificamerican.com/article/the-u-s-just-approved-galleri-the-first-blood-test-of-its-kind-to-screen-for-multiple-cancers/",
-      "summary": "The test, Galleri, screens for dozens of forms of cancer, including many that have no other routine assay",
-      "source": "Scientific American",
-      "topic": "Science",
-      "published": "2026-12-15T17:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "3295b3865878",
-      "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-      "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-      "summary": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
-      "source": "CNBC Business",
-      "topic": "Business",
-      "published": "2026-12-15T16:54:45+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "3e51323a050a",
-      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-      "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around \u00a3829 per mis-sold agreement.",
-      "source": "BBC Business",
-      "topic": "Business",
-      "published": "2026-12-15T16:46:39+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "32dbb8a52c1f",
-      "title": "STAT+: FDA grants broad approval to Grail\u2019s cancer detection blood test",
-      "link": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
-      "summary": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail.",
-      "source": "STAT News",
-      "topic": "Health",
-      "published": "2026-12-15T16:45:31+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "d573414ade2a",
-      "title": "The \u2018Exposed Cranium\u2019 Nebula",
-      "link": "https://www.theatlantic.com/photography/2026/12/day-15-2026-space-telescope-advent-calendar-exposed-cranium-nebula/689738/?utm_source=feed",
-      "summary": "Day 15 of the 2026 Space Telescope Advent Calendar",
-      "source": "The Atlantic",
-      "topic": "Culture",
-      "published": "2026-12-15T16:35:19+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "d4c8d1267cb1",
-      "title": "STAT+: Medicare\u2019s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
-      "link": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss",
-      "summary": "The government is on track to spend billions to offer weight loss drugs in a Medicare pilot program.",
-      "source": "STAT News",
-      "topic": "Health",
-      "published": "2026-12-15T16:27:47+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "95969b9ee89a",
-      "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-      "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
-      "summary": "Airbus is expanding its factory footprint in North Carolina and will increase production of fuselages for its A350 wide-body airplanes.",
-      "source": "CNBC Business",
-      "topic": "Business",
-      "published": "2026-12-15T16:13:49+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "77a05e7f785a",
-      "title": "How to End the Tech Oligarchy",
-      "link": "https://www.theatlantic.com/podcasts/2026/12/how-to-end-the-tech-oligarchy/689771/?utm_source=feed",
-      "summary": "Can the new Congress place the national interest over the interests of Silicon Valley billionaires?",
-      "source": "The Atlantic",
-      "topic": "Culture",
-      "published": "2026-12-15T16:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "bd08fc363e92",
-      "title": "Daily Cartoon: Tuesday, December 15th",
-      "link": "https://www.newyorker.com/cartoons/daily-cartoon/tuesday-december-15th-your-parents",
-      "summary": "A drawing that riffs on the latest news and happenings.",
-      "source": "The New Yorker",
-      "topic": "Culture",
-      "published": "2026-12-15T15:48:14+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "424beffce416",
-      "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-      "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-      "summary": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
-      "source": "CNBC Business",
-      "topic": "Business",
-      "published": "2026-12-15T15:45:20+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "ca21a7704d6a",
-      "title": "STAT+: Novartis drug cleared for severe autoimmune disease",
-      "link": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
-      "summary": "Novartis's drug Khondaya has won FDA approval as a treatment for Sj\u00f6gren's disease, becoming the first targeted drug for the autoimmune condition.",
-      "source": "STAT News",
-      "topic": "Health",
-      "published": "2026-12-15T15:28:47+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "fdf24c1a8a02",
-      "title": "Congress bans disability discrimination in organ transplants",
-      "link": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
-      "summary": "Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant.",
-      "source": "STAT News",
-      "topic": "Health",
-      "published": "2026-12-15T15:24:11+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "94d77d5b3511",
-      "title": "This famous number is irrational, according to AI. Mathematicians have deeper questions",
-      "link": "https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/",
-      "summary": "An OpenAI proof claims to solve a long-standing problem in transcendence theory",
-      "source": "Scientific American",
-      "topic": "Science",
-      "published": "2026-12-15T14:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "8341401c7366",
-      "title": "The Least Heroic Form of Government",
-      "link": "https://www.theatlantic.com/ideas/2026/12/charles-de-gaulle-france-wwii/689781/?utm_source=feed",
-      "summary": "Before Charles de Gaulle was an airport, he was a scrappy underdog.",
-      "source": "The Atlantic",
-      "topic": "Culture",
-      "published": "2026-12-15T14:00:00+00:00",
-      "paywalled": true
     },
     {
       "id": "e07c772581c8",
@@ -523,16 +923,6 @@
       "paywalled": false
     },
     {
-      "id": "8476b702ae7d",
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-      "source": "BBC Politics",
-      "topic": "Politics",
-      "published": "2026-12-15T13:21:46+00:00",
-      "paywalled": false
-    },
-    {
       "id": "44eb879d2146",
       "title": "The Download: Teaching robots to move and the AI clone economy",
       "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
@@ -540,16 +930,6 @@
       "source": "MIT Technology Review",
       "topic": "Technology",
       "published": "2026-12-15T13:10:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "2f23f3084198",
-      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-      "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
-      "source": "BBC Business",
-      "topic": "Business",
-      "published": "2026-12-15T13:07:23+00:00",
       "paywalled": false
     },
     {
@@ -563,16 +943,6 @@
       "paywalled": false
     },
     {
-      "id": "7f14d9313177",
-      "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-      "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-      "summary": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
-      "source": "NPR Politics",
-      "topic": "Politics",
-      "published": "2026-12-15T12:31:01+00:00",
-      "paywalled": false
-    },
-    {
       "id": "c93ff6590e4e",
       "title": "A Notorious Pennsylvania Plastics Plant May Soon Be Allowed to Pollute Even More",
       "link": "https://e360.yale.edu/digest/monaca-ethane-plant",
@@ -580,86 +950,6 @@
       "source": "Yale Environment 360",
       "topic": "Climate",
       "published": "2026-12-15T11:57:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "686b78989e6e",
-      "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-      "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
-      "source": "NPR World",
-      "topic": "World",
-      "published": "2026-12-15T11:11:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "4662140ded7c",
-      "title": "The Resurgence of \u201cLove Thy Neighbor\u201d Politics",
-      "link": "https://www.newyorker.com/news/the-lede/the-resurgence-of-love-thy-neighbor-politics",
-      "summary": "At a moment when empathy has become an object of suspicion in conservative Christian circles, Democrats won races in deep-red states with a message rooted in Jesus\u2019 teachings on love.",
-      "source": "The New Yorker",
-      "topic": "Culture",
-      "published": "2026-12-15T11:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "5ce953ce008b",
-      "title": "The Best Theatre of 2026",
-      "link": "https://www.newyorker.com/culture/2026-in-review/the-best-theatre-of-2026",
-      "summary": "Our critic picks sixteen favorites from the New York stage.",
-      "source": "The New Yorker",
-      "topic": "Culture",
-      "published": "2026-12-15T11:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "2637a45fb9e3",
-      "title": "2hollis and the Sound of Right Now",
-      "link": "https://www.newyorker.com/culture/pop-music/2hollis-and-the-sound-of-right-now",
-      "summary": "\u201cPirouette,\u201d the musician\u2019s gaudiest and most accomplished project yet, sounds like little else in contemporary pop music. Which is to say, it sounds precisely like the present moment\u2014not a repackaged version of the past.",
-      "source": "The New Yorker",
-      "topic": "Culture",
-      "published": "2026-12-15T11:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "7d0d46745b08",
-      "title": "Your Kalshi Wrapped",
-      "link": "https://www.newyorker.com/humor/shouts-murmurs/your-kalshi-wrapped",
-      "summary": "You gambled, we profited.",
-      "source": "The New Yorker",
-      "topic": "Culture",
-      "published": "2026-12-15T11:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "1532c3452ffa",
-      "title": "Simple amino acid supplement dramatically reduces Alzheimer\u2019s damage in mice",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-      "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer\u2019s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a",
-      "source": "ScienceDaily",
-      "topic": "Science",
-      "published": "2026-12-15T10:38:55+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "7b6653956915",
-      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-      "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-      "source": "NPR Politics",
-      "topic": "Politics",
-      "published": "2026-12-15T10:16:20+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "4abba1298398",
-      "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
-      "link": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
-      "source": "BBC Politics",
-      "topic": "Politics",
-      "published": "2026-12-15T10:02:22+00:00",
       "paywalled": false
     },
     {
@@ -693,26 +983,6 @@
       "paywalled": false
     },
     {
-      "id": "6cfc852bf291",
-      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-      "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-      "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
-      "source": "BBC Business",
-      "topic": "Business",
-      "published": "2026-12-15T08:44:20+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "4be2f6ec4246",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "summary": "Today\u2019s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot\u2019s",
-      "source": "MIT Technology Review",
-      "topic": "Technology",
-      "published": "2026-12-15T08:24:23+00:00",
-      "paywalled": false
-    },
-    {
       "id": "4cd2acf01a12",
       "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
       "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
@@ -733,16 +1003,6 @@
       "paywalled": false
     },
     {
-      "id": "a2e16073b4ed",
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "source": "BBC Politics",
-      "topic": "Politics",
-      "published": "2026-12-15T00:57:29+00:00",
-      "paywalled": false
-    },
-    {
       "id": "8f5298d21854",
       "title": "Will the Nvidia scandal help rival chip makers?",
       "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
@@ -750,66 +1010,6 @@
       "source": "BBC Business",
       "topic": "Business",
       "published": "2026-12-15T00:03:13+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "35e0ebd19142",
-      "title": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
-      "link": "https://www.nature.com/articles/d41586-026-04088-7",
-      "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04088-7Power to the PhDs: early-career researchers must organize for greater research autonomy",
-      "source": "Nature News",
-      "topic": "Science",
-      "published": "2026-12-15T00:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "8bc315a80591",
-      "title": "Who gets trusted access to frontier AI during a disease outbreak?",
-      "link": "https://www.nature.com/articles/d41586-026-04086-9",
-      "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9Who gets trusted access to frontier AI during a disease outbreak?",
-      "source": "Nature News",
-      "topic": "Science",
-      "published": "2026-12-15T00:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "bd4e00e6c1b3",
-      "title": "Pay reviewers for quality, not just speed",
-      "link": "https://www.nature.com/articles/d41586-026-04089-6",
-      "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04089-6Pay reviewers for quality, not just speed",
-      "source": "Nature News",
-      "topic": "Science",
-      "published": "2026-12-15T00:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "1eb5c0213701",
-      "title": "Reflections on the work of J. J. Thomson, who discovered electrons",
-      "link": "https://www.nature.com/articles/d41586-026-03728-2",
-      "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03728-2Birthday celebrations for a pioneering physicist, and revisiting the discovery of penicillin in this week\u2019s pick from the Nature archive.",
-      "source": "Nature News",
-      "topic": "Science",
-      "published": "2026-12-15T00:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "79a5162a9558",
-      "title": "AI data centres must account for seasonal water stress",
-      "link": "https://www.nature.com/articles/d41586-026-04087-8",
-      "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04087-8AI data centres must account for seasonal water stress",
-      "source": "Nature News",
-      "topic": "Science",
-      "published": "2026-12-15T00:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "f9df0b793e02",
-      "title": "Retraction Note: In vivo base editing of <i>Chd3</i> rescues behavioural abnormalities in mice",
-      "link": "https://www.nature.com/articles/s41586-026-11525-0",
-      "summary": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11525-0Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
-      "source": "Nature News",
-      "topic": "Science",
-      "published": "2026-12-15T00:00:00+00:00",
       "paywalled": false
     },
     {
@@ -833,96 +1033,6 @@
       "paywalled": false
     },
     {
-      "id": "4e1b4b18c138",
-      "title": "El costo t\u00f3xico de quemar residuos pl\u00e1sticos",
-      "link": "https://insideclimatenews.org/news/14122026/el-costo-toxico-de-quemar-residuos-plasticos/",
-      "summary": "Read this article in English. Prisioneros del Pl\u00e1stico: Segunda parte de una serie sobre los da\u00f1os a la salud y al medio ambiente que provoca la quema de pl\u00e1stico al aire libre en pa\u00edses con escasos recursos, como Guatemala. Este historia cont\u00f3 con el apoyo del Centro Pulitzer. H",
-      "source": "Inside Climate News",
-      "topic": "Climate",
-      "published": "2026-12-14T22:23:02+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "82a6cea3bf2c",
-      "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-      "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-      "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
-      "source": "CNBC Business",
-      "topic": "Business",
-      "published": "2026-12-14T21:18:33+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "5aae53c4d590",
-      "title": "Why Climate Models Underestimate the Risk of Extreme Weather",
-      "link": "https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/",
-      "summary": "Dangerous heatwaves, flooding and droughts will be more intense and more frequent than expected in the coming years, new research suggests.&#160; A shift of regional weather patterns caused by global warming sets the stage for extremes that would not have been possible without th",
-      "source": "Inside Climate News",
-      "topic": "Climate",
-      "published": "2026-12-14T20:09:53+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "d8e8c8551aa7",
-      "title": "Boeing to cut more than 800 workers in Washington state",
-      "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
-      "summary": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
-      "source": "CNBC Business",
-      "topic": "Business",
-      "published": "2026-12-14T19:25:52+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "28b7875bac9b",
-      "title": "Anthropic\u2019s game-changing math results verified by independent mathematician",
-      "link": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/",
-      "summary": "New checks confirm the mathematical logic behind dozens of major new number theory results",
-      "source": "Scientific American",
-      "topic": "Science",
-      "published": "2026-12-14T19:20:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "c5c4d96914bd",
-      "title": "Can we slow down women\u2019s biological clock?",
-      "link": "https://www.scientificamerican.com/article/can-we-slow-down-womens-biological-clock/",
-      "summary": "Researchers are pinpointing what drives fertility decline",
-      "source": "Scientific American",
-      "topic": "Science",
-      "published": "2026-12-14T19:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "f87c9385f8d3",
-      "title": "We might be easier to clone than we think",
-      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), ",
-      "source": "MIT Technology Review",
-      "topic": "Technology",
-      "published": "2026-12-14T18:07:49+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "3072e3421601",
-      "title": "Daily Cartoon: Monday, December 14th",
-      "link": "https://www.newyorker.com/cartoons/daily-cartoon/monday-december-14th-shameless-sycophants",
-      "summary": "A drawing that riffs on the latest news and happenings.",
-      "source": "The New Yorker",
-      "topic": "Culture",
-      "published": "2026-12-14T17:18:20+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "3cb7df4d3b7d",
-      "title": "Feeling SAD? How to treat seasonal affective disorder",
-      "link": "https://www.scientificamerican.com/article/feeling-sad-how-to-treat-seasonal-affective-disorder/",
-      "summary": "&ldquo;For a long time there has been awareness that some people kind of hibernate in the winter&rdquo;",
-      "source": "Scientific American",
-      "topic": "Science",
-      "published": "2026-12-14T16:00:00+00:00",
-      "paywalled": false
-    },
-    {
       "id": "49994921fe47",
       "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
       "link": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
@@ -933,26 +1043,6 @@
       "paywalled": false
     },
     {
-      "id": "345c6238cbdd",
-      "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
-      "summary": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory cell clusters implicat",
-      "source": "ScienceDaily",
-      "topic": "Science",
-      "published": "2026-12-14T13:19:35+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "f3044d45cd4b",
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year f",
-      "source": "MIT Technology Review",
-      "topic": "Technology",
-      "published": "2026-12-14T13:10:00+00:00",
-      "paywalled": false
-    },
-    {
       "id": "fed7362007f5",
       "title": "Europe, China Hit Major EV Milestones",
       "link": "https://e360.yale.edu/digest/europe-china-evs",
@@ -960,36 +1050,6 @@
       "source": "Yale Environment 360",
       "topic": "Climate",
       "published": "2026-12-14T13:10:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "56d1cd88a2d1",
-      "title": "5 things Stanford scientists say you\u2019re getting wrong about protein",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
-      "summary": "From protein-packed potato chips to fortified bottled water, America\u2019s obsession with protein has reached extraordinary levels. But Stanford Medicine experts say the science may not justify the hype, especially since most Americans already consume plenty of protein.",
-      "source": "ScienceDaily",
-      "topic": "Science",
-      "published": "2026-12-14T10:31:34+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "8dac99fb3516",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they\u2019ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of th",
-      "source": "MIT Technology Review",
-      "topic": "Technology",
-      "published": "2026-12-14T10:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "4ae8c268ed40",
-      "title": "High Costs Stall New York\u2019s Thermal Energy Push",
-      "link": "https://insideclimatenews.org/news/14122026/new-york-thermal-energy-roadblocks/",
-      "summary": "New York wants to use thermal energy networks to reduce buildings\u2019 reliance on fossil fuels, but high project costs could stand in the way. The networks can heat and cool multiple properties through a shared system of underground water pipes and heat pumps\u2014often using less electr",
-      "source": "Inside Climate News",
-      "topic": "Climate",
-      "published": "2026-12-14T10:00:00+00:00",
       "paywalled": false
     },
     {
