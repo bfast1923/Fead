@@ -1,45 +1,445 @@
 {
-  "generated_at": "2026-12-26T17:14:40.268989+00:00",
-  "count": 79,
+  "generated_at": "2026-12-27T17:43:15.439608+00:00",
+  "count": 67,
   "articles": [
     {
-      "id": "0c258764dd73",
-      "title": "Boxing Day sales off to steady start, early data suggests",
-      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+      "id": "9f92ca6717ab",
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "source": "BBC World",
+      "topic": "World",
+      "published": "2026-12-27T16:28:24+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "42f8f8bd74be",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
       "source": "BBC Business",
       "topic": "Business",
-      "published": "2026-12-26T16:51:44+00:00",
+      "published": "2026-12-27T16:09:39+00:00",
       "paywalled": false
     },
     {
-      "id": "d8aad28a0ac3",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "source": "BBC World",
-      "topic": "World",
-      "published": "2026-12-26T16:48:08+00:00",
+      "id": "d66b264cfd4e",
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+      "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
+      "source": "ScienceDaily",
+      "topic": "Science",
+      "published": "2026-12-27T16:03:59+00:00",
       "paywalled": false
     },
     {
-      "id": "c01ece5839ee",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "id": "f904532cbb48",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Ni\u00f1o to the heavier precipitation.",
       "source": "BBC World",
       "topic": "World",
-      "published": "2026-12-26T16:14:23+00:00",
+      "published": "2026-12-27T16:00:48+00:00",
       "paywalled": false
     },
     {
-      "id": "4d4bb7c82c98",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "id": "77a411f00231",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
       "source": "BBC World",
       "topic": "World",
-      "published": "2026-12-26T15:19:58+00:00",
+      "published": "2026-12-27T15:37:15+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "8b5e20318360",
+      "title": "Cityscape",
+      "link": "https://www.theatlantic.com/books/2026/12/a-poem-by-georgia-san-li-cityscape/689941/?utm_source=feed",
+      "summary": "A poem",
+      "source": "The Atlantic",
+      "topic": "Culture",
+      "published": "2026-12-27T15:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "8e38cba3fd59",
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+      "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+      "source": "NPR World",
+      "topic": "World",
+      "published": "2026-12-27T14:56:47+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "16889f5f0d91",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "source": "BBC Business",
+      "topic": "Business",
+      "published": "2026-12-27T14:00:47+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "7c3859b2ebca",
+      "title": "The latest Yoto Mini is my kid\u2019s favorite (and only) gadget",
+      "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it [&#823",
+      "source": "The Verge",
+      "topic": "Technology",
+      "published": "2026-12-27T14:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "be1c49585a38",
+      "title": "Do Atheists Have Belief?",
+      "link": "https://www.theatlantic.com/podcasts/2026/12/christopher-beha/689893/?utm_source=feed",
+      "summary": "The novelist Christopher Beha argues that everyone\u2014even atheists\u2014must take some things on faith.",
+      "source": "The Atlantic",
+      "topic": "Culture",
+      "published": "2026-12-27T14:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "592a876d217e",
+      "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "source": "BBC World",
+      "topic": "World",
+      "published": "2026-12-27T13:34:38+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "9661d32e2e9b",
+      "title": "The Secret to a Good Jane Austen Adaptation",
+      "link": "https://www.theatlantic.com/culture/2026/12/jane-austen-pride-prejudice-netflix-adaptation/689928/?utm_source=feed",
+      "summary": "Her dialogue is fairly perfect. Her characters manage themselves. What\u2019s an enterprising director to do?",
+      "source": "The Atlantic",
+      "topic": "Culture",
+      "published": "2026-12-27T13:20:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "dc41300fb0e6",
+      "title": "Post-Trump, we could see the most wide open presidential race in more than a generation",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
+      "summary": "NPR's Tamara Keith and Time Magazine Washington Bureau Chief Molly Ball discuss the wide-open fields for the 2028 presidential nominations.",
+      "source": "NPR Politics",
+      "topic": "Politics",
+      "published": "2026-12-27T13:09:53+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "94138c65a8e5",
+      "title": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
+      "summary": "NPR's Tamara Keith asks Rep. Jim Himes, D-Conn., about U.S. military exercises near Cuba and the possibility of a U.S. invasion.",
+      "source": "NPR Politics",
+      "topic": "Politics",
+      "published": "2026-12-27T13:01:26+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "a69e3a2d2ae3",
+      "title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
+      "summary": "Presidents tend to turn to foreign policy in their last years in office. Currently President Trump seems to be focusing on Cuba.",
+      "source": "NPR Politics",
+      "topic": "Politics",
+      "published": "2026-12-27T13:01:23+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "3769bd135d01",
+      "title": "The $1,915 Hair Appointment",
+      "link": "https://www.theatlantic.com/ideas/2026/12/hair-salon-black-women-styling-cost/689920/?utm_source=feed",
+      "summary": "Black women are spending more and more on our hair.",
+      "source": "The Atlantic",
+      "topic": "Culture",
+      "published": "2026-12-27T13:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "13d97235e446",
+      "title": "How China\u2019s EVs became an existential threat to the US",
+      "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the lan",
+      "source": "The Verge",
+      "topic": "Technology",
+      "published": "2026-12-27T12:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "c50cb273be44",
+      "title": "15 of Our Most-Read Stories of 2026",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/15-of-our-most-read-stories-of-2026/689952/?utm_source=feed",
+      "summary": "These articles explore the best free restaurant bread in America, a weekend at Jeff Bezos\u2019s private retreat, and more.",
+      "source": "The Atlantic",
+      "topic": "Culture",
+      "published": "2026-12-27T12:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "229195b05035",
+      "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+      "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
+      "source": "NPR Health",
+      "topic": "Health",
+      "published": "2026-12-27T12:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "51b592e73d1a",
+      "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+      "summary": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devi",
+      "source": "ScienceDaily",
+      "topic": "Science",
+      "published": "2026-12-27T11:04:16+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "d3ac6ba1c3f0",
+      "title": "How Anthropic\u2019s Project Glasswing used AI to uncover security flaws",
+      "link": "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/",
+      "summary": "With Project Glasswing, Anthropic turned AI&rsquo;s newfound prowess at hacking into a powerful tool for cybersecurity",
+      "source": "Scientific American",
+      "topic": "Science",
+      "published": "2026-12-27T11:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "ab81721f7bb6",
+      "title": "What the Word of the Year Says About Us",
+      "link": "https://www.newyorker.com/magazine/2027/01/04/what-the-word-of-the-year-says-about-us",
+      "summary": "The real omnipresence of \u201cagency\u201d\u2014Merriam-Webster\u2019s pick for 2026\u2014comes from our fear that soon nobody will have any.",
+      "source": "The New Yorker",
+      "topic": "Culture",
+      "published": "2026-12-27T11:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "00e88bc9d899",
+      "title": "\u201cLess,\u201d by Peter Sirr",
+      "link": "https://www.newyorker.com/magazine/2027/01/04/less-peter-sirr-poem",
+      "summary": "\u201cForget, for once. The charts, the graphs.\u201d",
+      "source": "The New Yorker",
+      "topic": "Culture",
+      "published": "2026-12-27T11:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "9bdf9708731c",
+      "title": "Taymour Soomro Reads \u201cThe Calcutta Affair\u201d",
+      "link": "https://www.newyorker.com/podcast/the-writers-voice/taymour-soomro-reads-the-calcutta-affair",
+      "summary": "The author reads his story from the January 4 & 11, 2027, issue of the magazine.",
+      "source": "The New Yorker",
+      "topic": "Culture",
+      "published": "2026-12-27T11:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "ccbe66d7e094",
+      "title": "Restaurant Review: Humm",
+      "link": "https://www.newyorker.com/culture/the-food-scene/daniel-humms-inconsistent-indulgences",
+      "summary": "The Eleven Madison Park chef\u2019s new namesake restaurant struggles to match a muddled menu to its art-filled space.",
+      "source": "The New Yorker",
+      "topic": "Culture",
+      "published": "2026-12-27T11:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "d4879a87f740",
+      "title": "Taymour Soomro on What Love Can Do to Us",
+      "link": "https://www.newyorker.com/books/this-week-in-fiction/taymour-soomro-01-04-27",
+      "summary": "The author discusses his story \u201cThe Calcutta Affair.\u201d",
+      "source": "The New Yorker",
+      "topic": "Culture",
+      "published": "2026-12-27T11:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "391f3a2610d7",
+      "title": "\u201cVenetian vedute,\u201d by Robin Robertson",
+      "link": "https://www.newyorker.com/magazine/2027/01/04/venetian-vedute-robin-robertson-poem",
+      "summary": "\u201cThe city stares into its own reflection in the water.\u201d",
+      "source": "The New Yorker",
+      "topic": "Culture",
+      "published": "2026-12-27T11:00:00+00:00",
+      "paywalled": true
+    },
+    {
+      "id": "7779ee84f7b5",
+      "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+      "link": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
+      "summary": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.",
+      "source": "BBC Politics",
+      "topic": "Politics",
+      "published": "2026-12-27T10:29:17+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "56e6bbd69a49",
+      "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+      "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+      "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
+      "source": "NPR Health",
+      "topic": "Health",
+      "published": "2026-12-27T10:01:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "e7cabaa52ae4",
+      "title": "The president is now in charge of picking the head of the Copyright Office",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+      "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
+      "source": "NPR Politics",
+      "topic": "Politics",
+      "published": "2026-12-27T10:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "65724760e27e",
+      "title": "Gold Mines Ran Through It: Restoring Montana\u2019s Ninemile Creek",
+      "link": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration/",
+      "summary": "MISSOULA, Mont.\u2014The recent history of Montana\u2019s Ninemile Valley is, as with so many other places in the West, one of extraction. In the late 19th century, settlers discovered gold in northwestern Montana, deposited in the remains of the prehistoric Lake Missoula by the massive re",
+      "source": "Inside Climate News",
+      "topic": "Climate",
+      "published": "2026-12-27T10:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "18976dcff16e",
+      "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+      "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+      "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
+      "source": "NPR Health",
+      "topic": "Health",
+      "published": "2026-12-27T10:00:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "1a2d2743079c",
+      "title": "China Can Now Produce Much More of the World\u2019s Most Potent Greenhouse Gas",
+      "link": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
+      "summary": "Read this article in Chinese \u9605\u8bfb\u672c\u6587\u4e2d\u6587\u7248. Near the banks of the Yellow River in China\u2019s Inner Mongolia, a chemical plant recently began operations that could alter Earth\u2019s atmospheric chemistry for the next 1,000 years. Located in an industrial park on the outskirts of Hohhot, the pl",
+      "source": "Inside Climate News",
+      "topic": "Climate",
+      "published": "2026-12-27T09:55:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "25cbbeed3a91",
+      "title": "\u4e2d\u56fd\u5927\u5e45\u6269\u4ea7\u5168\u7403\u6700\u5f3a\u6548\u6e29\u5ba4\u6c14\u4f53",
+      "link": "https://insideclimatenews.org/news/27122026/%e4%b8%ad%e5%9b%bd%e5%a4%a7%e5%b9%85%e6%89%a9%e4%ba%a7%e5%85%a8%e7%90%83%e6%9c%80%e5%bc%ba%e6%95%88%e6%b8%a9%e5%ae%a4%e6%b0%94%e4%bd%93/",
+      "summary": "Read this article in&#160;English. \u5728\u4e2d\u56fd\u5185\u8499\u53e4\u7684\u9ec4\u6cb3\u5cb8\u8fb9\uff0c\u4e00\u5ea7\u5316\u5de5\u5382\u6700\u8fd1\u521a\u521a\u6295\u4ea7\u3002\u8fd9\u91cc\u751f\u4ea7\u7684\u6c14\u4f53\u4e00\u65e6\u8fdb\u5165\u5927\u6c14\uff0c\u5c31\u4f1a\u6539\u53d8\u5730\u7403\u5927\u6c14\u7684\u5316\u5b66\u7ec4\u6210\uff0c\u5f71\u54cd\u957f\u8fbe\u5343\u5e74\u3002 9\u6708\u6295\u4ea7\u8fd9\u5ea7\u65b0\u5de5\u5382\u4f4d\u4e8e\u547c\u548c\u6d69\u7279\u90ca\u5916\u7684\u4e00\u5904\u5de5\u4e1a\u56ed\u533a\uff0c\u4e3b\u8981\u4ea7\u54c1\u4e4b\u4e00\u662f\u516d\u6c1f\u5316\u786b\uff08SF\u2086\uff09\u3002\u8fd9\u79cd\u5408\u6210\u6c14\u4f53\u662f\u9ad8\u538b\u7535\u6c14\u8bbe\u5907\u7684\u7edd\u7f18\u4ecb\u8d28\uff0c\u5728\u534a\u5bfc\u4f53\u82af\u7247\u5236\u9020\u4e2d\u7684\u5e94\u7528\u4e5f\u8d8a\u6765\u8d8a\u591a\u3002\u7136\u800c\uff0c\u516d\u6c1f\u5316\u786b\u662f\u5168\u7403\u6700\u5f3a\u6548\u7684\u6e29\u5ba4\u6c14\u4f53\u3002\u6309\u76f8\u540c\u91cd\u91cf\u8ba1\u7b97\uff0c\u5b83\u6ede\u7559\u70ed\u91cf\u7684\u80fd\u529b\u662f\u4e8c\u6c27\u5316\u78b3\u768424,300\u500d\uff0c\u800c\u4e14\u53ef\u5728\u5927\u6c14\u4e2d\u5b58\u7559\u7ea6\u4e00\u5343\u5e74\u3002 \u5185\u8499\u53e4\u79d1\u7f8e\u7279\u7535\u5b50\u6750\u6599\u516c\u53f8\u7684\u8fd9\u5ea7\u5de5\u5382\u516d\u6c1f\u5316\u786b\u5e74\u4ea7\u80fd\u4e3a1.2\u4e07\u516c\u5428\uff0c\u8fd9\u53ea\u662f\u4e24\u671f\u9879\u76ee\u7684\u4e00\u671f",
+      "source": "Inside Climate News",
+      "topic": "Climate",
+      "published": "2026-12-27T09:50:00+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "f163061b81bb",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "source": "BBC World",
+      "topic": "World",
+      "published": "2026-12-27T09:13:58+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "e3bdc3359e01",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "source": "BBC World",
+      "topic": "World",
+      "published": "2026-12-27T08:33:11+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "6aa0d5d7c762",
+      "title": "Record rush to court before no-fault evictions ended",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+      "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+      "source": "BBC Business",
+      "topic": "Business",
+      "published": "2026-12-27T08:03:38+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "706be9c11187",
+      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+      "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+      "source": "NPR Politics",
+      "topic": "Politics",
+      "published": "2026-12-27T07:31:29+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "c3ae029a268b",
+      "title": "England faces more water restrictions this summer unless heavy rain falls",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+      "source": "BBC Politics",
+      "topic": "Politics",
+      "published": "2026-12-27T05:08:33+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "9dbf3fa7f698",
+      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+      "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+      "source": "NPR Politics",
+      "topic": "Politics",
+      "published": "2026-12-27T04:25:20+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "e16c4b036426",
+      "title": "Blocking just one protein supercharges the immune system against cancer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+      "summary": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body\u2019s natural defenses against tumors.",
+      "source": "ScienceDaily",
+      "topic": "Science",
+      "published": "2026-12-27T01:41:20+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "b14486cccbc5",
+      "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
+      "summary": "The UN names its first female Secretary-General \u2014 but only for two months.",
+      "source": "NPR World",
+      "topic": "World",
+      "published": "2026-12-26T22:21:34+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "0c258764dd73",
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+      "source": "BBC Business",
+      "topic": "Business",
+      "published": "2026-12-26T18:08:04+00:00",
+      "paywalled": false
+    },
+    {
+      "id": "996780c19602",
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+      "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+      "source": "NPR World",
+      "topic": "World",
+      "published": "2026-12-26T17:13:16+00:00",
       "paywalled": false
     },
     {
@@ -63,26 +463,6 @@
       "paywalled": true
     },
     {
-      "id": "e208a73ce98f",
-      "title": "A Delicious Warning About Clinging to the Past",
-      "link": "https://www.theatlantic.com/books/2026/12/cazalet-chronicles-elizabeth-jane-howard-book-review/689917/?utm_source=feed",
-      "summary": "A classic English novel follows one family\u2019s struggle to accept change. It\u2019s perfect reading on the eve of a new year.",
-      "source": "The Atlantic",
-      "topic": "Culture",
-      "published": "2026-12-26T13:20:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "c89fbb4aa13f",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "source": "BBC World",
-      "topic": "World",
-      "published": "2026-12-26T13:05:14+00:00",
-      "paywalled": false
-    },
-    {
       "id": "b53fef626f03",
       "title": "One company says Congress just gave it a green light for deep-sea mining",
       "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
@@ -90,66 +470,6 @@
       "source": "The Verge",
       "topic": "Technology",
       "published": "2026-12-26T13:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "45ae62d217bc",
-      "title": "Photos: The Year in Volcanic Activity",
-      "link": "https://www.theatlantic.com/photography/2026/12/2026-year-volcanic-activity/689800/?utm_source=feed",
-      "summary": "Images of the wide variety of volcanic activity that took place in 2026",
-      "source": "The Atlantic",
-      "topic": "Culture",
-      "published": "2026-12-26T13:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "534d307e8927",
-      "title": "What Americans Ate This Year",
-      "link": "https://www.theatlantic.com/newsletters/2026/12/what-americans-ate-this-year/689785/?utm_source=feed",
-      "summary": "A collection of stories examining how the food that filled our plates in 2026 reflected shifts in palate, climate, and more",
-      "source": "The Atlantic",
-      "topic": "Culture",
-      "published": "2026-12-26T13:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "eedd97e5e8ff",
-      "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
-      "summary": "",
-      "source": "NPR Politics",
-      "topic": "Politics",
-      "published": "2026-12-26T12:38:21+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "119e76fcbd40",
-      "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
-      "summary": "The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen. Mitch McConnell (R-Ky.).",
-      "source": "NPR Politics",
-      "topic": "Politics",
-      "published": "2026-12-26T12:38:18+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "8385e209006c",
-      "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
-      "summary": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
-      "source": "NPR World",
-      "topic": "World",
-      "published": "2026-12-26T12:38:11+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "f8ff97e1807b",
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "source": "BBC World",
-      "topic": "World",
-      "published": "2026-12-26T12:10:29+00:00",
       "paywalled": false
     },
     {
@@ -173,36 +493,6 @@
       "paywalled": false
     },
     {
-      "id": "bdeefbcc3c92",
-      "title": "The Most Outrageous Member of Congress Hasn\u2019t Even Been Sworn In Yet",
-      "link": "https://www.theatlantic.com/politics/2026/12/anthony-constantino-republican-congress/689968/?utm_source=feed",
-      "summary": "Anthony Constantino\u2014a businessman turned boxer turned MAGA rapper\u2014heads to Congress ready to fight.",
-      "source": "The Atlantic",
-      "topic": "Culture",
-      "published": "2026-12-26T12:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "8f6714e5b315",
-      "title": "The Rise of the Uncs",
-      "link": "https://www.theatlantic.com/culture/2026/12/49ers-uncs-age/689959/?utm_source=feed",
-      "summary": "The San Francisco 49ers have the league\u2019s oldest roster\u2014and its best record.",
-      "source": "The Atlantic",
-      "topic": "Culture",
-      "published": "2026-12-26T12:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "09670392f8ef",
-      "title": "Boko Haram attack kills dozens of Chadian soldiers",
-      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-      "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-      "source": "NPR World",
-      "topic": "World",
-      "published": "2026-12-26T11:32:03+00:00",
-      "paywalled": false
-    },
-    {
       "id": "b13f4ce11485",
       "title": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
       "link": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss",
@@ -223,36 +513,6 @@
       "paywalled": false
     },
     {
-      "id": "755a6b288f00",
-      "title": "Luca Guadagnino Believes in Imperfection",
-      "link": "https://www.newyorker.com/magazine/2027/01/04/luca-guadagnino-believes-in-imperfection",
-      "summary": "In town for his new film, \u201cArtificial,\u201d about Sam Altman and OpenAI, the director visits MOMA and muses on Jeff Bezos, bro culture, and the role of A.I. in art.",
-      "source": "The New Yorker",
-      "topic": "Culture",
-      "published": "2026-12-26T11:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "80099cf8341b",
-      "title": "How Julianne Moore Plays a Bad Actress",
-      "link": "https://www.newyorker.com/culture/the-new-yorker-interview/how-julianne-moore-plays-a-bad-actress",
-      "summary": "The star of \u201cThe Debut,\u201d now the front-runner in the Academy\u2019s Best Actress race, talks about why she\u2019s drawn to the \u201cextreme and fascinating\u201d drama of everyday life.",
-      "source": "The New Yorker",
-      "topic": "Culture",
-      "published": "2026-12-26T11:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "3e25e23ab6f9",
-      "title": "The Transcendent Hotness of Montgomery Clift",
-      "link": "https://www.newyorker.com/culture/the-weekend-essay/the-transcendent-hotness-of-montgomery-clift",
-      "summary": "Why gay men of a certain age have never fallen out of love with the tragically short-lived Monty, one of Hollywood\u2019s greatest actors.",
-      "source": "The New Yorker",
-      "topic": "Culture",
-      "published": "2026-12-26T11:00:00+00:00",
-      "paywalled": true
-    },
-    {
       "id": "2c6edfe51d86",
       "title": "New national walking routes to be created alongside rivers in England",
       "link": "https://www.bbc.co.uk/news/articles/cqvggxd45rkeo?at_medium=RSS&at_campaign=rss",
@@ -260,16 +520,6 @@
       "source": "BBC Politics",
       "topic": "Politics",
       "published": "2026-12-26T10:59:20+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "5e005bd659ee",
-      "title": "Ahead of 2028, Vance navigates the VP trap",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-      "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
-      "source": "NPR Politics",
-      "topic": "Politics",
-      "published": "2026-12-26T10:00:00+00:00",
       "paywalled": false
     },
     {
@@ -303,23 +553,13 @@
       "paywalled": false
     },
     {
-      "id": "8473312d8a4c",
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-      "source": "NPR World",
-      "topic": "World",
-      "published": "2026-12-26T09:09:57+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "22a9bda61c38",
-      "title": "Japan's defence minister admits failures over soldier's death",
-      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "source": "BBC World",
-      "topic": "World",
-      "published": "2026-12-26T05:10:00+00:00",
+      "id": "0cfa9b293f8d",
+      "title": "Math Puzzle: New Year\u2019s calculation",
+      "link": "https://www.scientificamerican.com/article/math-puzzle-new-years/",
+      "summary": "What is this mathematician&rsquo;s finger-counting trick?",
+      "source": "Scientific American",
+      "topic": "Science",
+      "published": "2026-12-26T05:00:00+00:00",
       "paywalled": false
     },
     {
@@ -363,30 +603,10 @@
       "paywalled": false
     },
     {
-      "id": "4802a2fc5fb0",
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-      "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
-      "source": "NPR World",
-      "topic": "World",
-      "published": "2026-12-25T12:21:37+00:00",
-      "paywalled": false
-    },
-    {
       "id": "c1091c55604d",
       "title": "Jensen Huang and the dark side of the founder myth",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning",
-      "source": "The Verge",
-      "topic": "Technology",
-      "published": "2026-12-25T12:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "24bf34fe365c",
-      "title": "Volkswagen is the canary in China\u2019s automotive coal mine",
-      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corpor",
       "source": "The Verge",
       "topic": "Technology",
       "published": "2026-12-25T12:00:00+00:00",
@@ -423,56 +643,6 @@
       "paywalled": false
     },
     {
-      "id": "a24b6918bbd2",
-      "title": "A tiny solar panel in the eye can restore sight after vision loss",
-      "link": "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/",
-      "summary": "The PRIMA implant is approved for use in Europe and could soon be available in the U.S.",
-      "source": "Scientific American",
-      "topic": "Science",
-      "published": "2026-12-25T11:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "bc17de2164a5",
-      "title": "A Christmas Reflection on Private Miracles and Public Tyranny",
-      "link": "https://www.newyorker.com/culture/2026-in-review/a-christmas-reflection-on-private-miracles-and-public-tyranny",
-      "summary": "None of us\u2014not the baby Jesus or the New York Knicks\u2014can escape the shadow of temporal trouble.",
-      "source": "The New Yorker",
-      "topic": "Culture",
-      "published": "2026-12-25T11:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "97898953ce9f",
-      "title": "LeBron James\u2019s Race Against Time",
-      "link": "https://www.newyorker.com/magazine/2027/01/04/lebron-james-race-against-time",
-      "summary": "At forty-one, he is still an \u00e9lite player with an unmatched understanding of the game. He also has sciatica. Can he help the Philadelphia 76ers win a championship?",
-      "source": "The New Yorker",
-      "topic": "Culture",
-      "published": "2026-12-25T11:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "ea312a889dc6",
-      "title": "Daily Cartoon: Friday, December 25th",
-      "link": "https://www.newyorker.com/cartoons/daily-cartoon/friday-december-25th-partridge-in-a-pear-tree",
-      "summary": "A drawing that riffs on the latest news and happenings.",
-      "source": "The New Yorker",
-      "topic": "Culture",
-      "published": "2026-12-25T11:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "550945b02c33",
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-      "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-      "source": "NPR Politics",
-      "topic": "Politics",
-      "published": "2026-12-25T10:56:42+00:00",
-      "paywalled": false
-    },
-    {
       "id": "2c42585982cc",
       "title": "Tiny trackers are unlocking the lives of insects",
       "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
@@ -493,16 +663,6 @@
       "paywalled": false
     },
     {
-      "id": "b2ec4c3fadd2",
-      "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
-      "summary": "The UN names its first female Secretary-General \u2014 but only for two months.",
-      "source": "NPR World",
-      "topic": "World",
-      "published": "2026-12-25T09:47:23+00:00",
-      "paywalled": false
-    },
-    {
       "id": "e19028e5c516",
       "title": "Cases of flu, COVID and RSV are rising. What you need to know",
       "link": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
@@ -510,286 +670,6 @@
       "source": "NPR Health",
       "topic": "Health",
       "published": "2026-12-25T09:46:26+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "0906188ab5b1",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-      "source": "BBC Business",
-      "topic": "Business",
-      "published": "2026-12-24T19:16:27+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "30305a46ec73",
-      "title": "STAT+: AI chatbots can give safe medical advice \u2014 until they get pushback",
-      "link": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
-      "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
-      "source": "STAT News",
-      "topic": "Health",
-      "published": "2026-12-24T19:00:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "7ddd194c3039",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo\u2014a sequel of sorts to last year's Underdogs",
-      "source": "Ars Technica",
-      "topic": "Technology",
-      "published": "2026-12-24T18:44:38+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "dd87d41dc2fa",
-      "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, a",
-      "source": "The Verge",
-      "topic": "Technology",
-      "published": "2026-12-24T18:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "6123bb61a7f0",
-      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-      "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region\u2019s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal com",
-      "source": "ScienceDaily",
-      "topic": "Science",
-      "published": "2026-12-24T17:40:53+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "d915091996cb",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "source": "BBC Business",
-      "topic": "Business",
-      "published": "2026-12-24T16:40:54+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "acb23f855a43",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in \u00a330bn takeover",
-      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "source": "BBC Business",
-      "topic": "Business",
-      "published": "2026-12-24T15:28:06+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "f278851f40e0",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "source": "Ars Technica",
-      "topic": "Technology",
-      "published": "2026-12-24T15:00:23+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "5c4e5b1fecc9",
-      "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
-      "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
-      "source": "ScienceDaily",
-      "topic": "Science",
-      "published": "2026-12-24T14:22:59+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "141812b25c43",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "source": "Ars Technica",
-      "topic": "Technology",
-      "published": "2026-12-24T13:00:41+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "c0c07ac7686b",
-      "title": "Medal thieves are scum of the earth, MP Carns says",
-      "link": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
-      "summary": "Ex-armed forces minister Al Carns hopes a \u00a350,000 reward will make the thieves \"rat each other out\".",
-      "source": "BBC Politics",
-      "topic": "Politics",
-      "published": "2026-12-24T12:32:28+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "8d51db9254f9",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "source": "Ars Technica",
-      "topic": "Technology",
-      "published": "2026-12-24T12:00:10+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "f3e446535d6e",
-      "title": "Chimps give their friends special treatment",
-      "link": "https://www.scientificamerican.com/article/chimps-give-their-friends-special-treatment/",
-      "summary": "Chimps don&rsquo;t steal from their friends&mdash;and they get mad when friends don&rsquo;t return the favor",
-      "source": "Scientific American",
-      "topic": "Science",
-      "published": "2026-12-24T11:45:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "f3ffe535757b",
-      "title": "Just 5 minutes with AI changed nearly 1 in 3 people\u2019s minds",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-      "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
-      "source": "ScienceDaily",
-      "topic": "Science",
-      "published": "2026-12-24T11:11:57+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "cc8142a386f6",
-      "title": "Scientists discover a surprisingly human trait in baboons",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-      "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
-      "source": "ScienceDaily",
-      "topic": "Science",
-      "published": "2026-12-24T10:24:55+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "04d4fdc4cd8f",
-      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
-      "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
-      "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
-      "source": "BBC Politics",
-      "topic": "Politics",
-      "published": "2026-12-24T10:01:04+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "28332c26199e",
-      "title": "AI is giving people an extreme case of future shock",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Claude was toiling away, organizing what would turn out to be a ",
-      "source": "MIT Technology Review",
-      "topic": "Technology",
-      "published": "2026-12-24T10:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "dc3faf22f524",
-      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-      "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
-      "source": "NPR Politics",
-      "topic": "Politics",
-      "published": "2026-12-24T10:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "678a2013f835",
-      "title": "Hurricanes in Hawai\u2018i Trigger First Payouts From Novel Coral Reef Insurance",
-      "link": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/",
-      "summary": "Five days after Hurricane Lala unleashed torrential rains and fierce winds across Hawai\u2018i in August, triggering catastrophic flooding and mass power outages across the state, Julia Rose snorkeled offshore Hawai\u2018i Island to assess a more hidden trail of destruction.&#160; Underwat",
-      "source": "Inside Climate News",
-      "topic": "Climate",
-      "published": "2026-12-24T10:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "391fab39491d",
-      "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-      "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-      "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
-      "source": "NPR Health",
-      "topic": "Health",
-      "published": "2026-12-24T10:00:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "96e7406ddf89",
-      "title": "In North Carolina, Millions in Future Environmental Grants Could Be Redirected to Public Schools",
-      "link": "https://insideclimatenews.org/news/24122026/north-carolina-smithfield-agreement-settlement/",
-      "summary": "A protracted legal dispute over who can receive funding from a historic agreement between the state of North Carolina and Smithfield Foods has tentatively been resolved, releasing more than $11 million in grant money for environmental projects.&#160; Originally negotiated in 2000",
-      "source": "Inside Climate News",
-      "topic": "Climate",
-      "published": "2026-12-24T09:55:00+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "3fc967e61d3f",
-      "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028",
-      "summary": "With the presidential election kick-off looming and a significant midterm election shift toward Democrats in the rearview mirror, the map of swing states may be evolving.",
-      "source": "NPR Politics",
-      "topic": "Politics",
-      "published": "2026-12-24T09:48:04+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "d87323a8b7d3",
-      "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
-      "link": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
-      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
-      "source": "STAT News",
-      "topic": "Health",
-      "published": "2026-12-24T09:30:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "6a49d2468fbf",
-      "title": "Opinion: Women\u2019s health needs more than recognition. It needs science",
-      "link": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
-      "summary": "Advancing women\u2019s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.",
-      "source": "STAT News",
-      "topic": "Health",
-      "published": "2026-12-24T09:30:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "ed7de8522a00",
-      "title": "STAT+: Inside Ron Wyden\u2019s evolution on \u2018Medicare for All\u2019",
-      "link": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
-      "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
-      "source": "STAT News",
-      "topic": "Health",
-      "published": "2026-12-24T09:30:00+00:00",
-      "paywalled": true
-    },
-    {
-      "id": "0255ffaf0efd",
-      "title": "Drone restrictions introduced at over 150 UK defence sites",
-      "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-      "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
-      "source": "BBC Politics",
-      "topic": "Politics",
-      "published": "2026-12-24T09:11:03+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "ec2f99811015",
-      "title": "Diesel falls below $5 a gallon for the first time in months",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-      "summary": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
-      "source": "NPR Business",
-      "topic": "Business",
-      "published": "2026-12-24T08:43:50+00:00",
-      "paywalled": false
-    },
-    {
-      "id": "b01d64456f7e",
-      "title": "U.S. and China agree to extend their trade truce for 6 months",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-      "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
-      "source": "NPR Business",
-      "topic": "Business",
-      "published": "2026-12-24T06:33:05+00:00",
       "paywalled": false
     }
   ]
